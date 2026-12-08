@@ -252,3 +252,10 @@ Please cite as:
 - 保存定位：架构深读素材；上游已定格，按「已定格上游」口径研究
 - 保存价值：序列建模全栈框架样本：翻译/语音任务的数据管线与分布式训练工程参考
 - 利用方案：深读（数据管线、分布式训练）；归外可服务化（翻译 MCP 候选）
+
+
+## Preservation note
+
+This repository is a preservation fork of facebookresearch/fairseq. The upstream project has been
+archived and is no longer actively maintained; this fork keeps the code publicly
+accessible for study and reference. The original license terms apply.
